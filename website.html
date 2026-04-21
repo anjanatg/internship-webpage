@@ -1,0 +1,137 @@
+<html>
+    <head>
+        <title>Web page</title>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+        <style>
+            #carouselExampleIndicators {
+                height: 500px;
+            }
+            #carouselExampleIndicators img {
+                width: 100%;
+                height: 500px ;
+                object-fit: cover; 
+            }
+            h1 {
+                padding-top: 100px;
+                padding-bottom: 20px;
+                font-size: 60px;
+            }
+            .navbar-brand {
+                font-size: xx-large;
+            }
+
+        </style>
+    </head>
+    <body style="background-color:#f7f5f0; ">
+        <nav class="navbar navbar-expand-lg fs-5 p-3 " style="background-color: #a5485e;">
+            <div class="container-fluid">
+                <a class="navbar-brand fst-italic" href="#">FAZIO</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav me-auto mb-2 ms-3 mb-lg-0">
+                        <li class="nav-item dropdown active ms-5">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                HOME
+                            </a>
+                            <ul class="dropdown-menu ">
+                                <li><a class="dropdown-item" href="#">Action</a></li>
+                                <li><a class="dropdown-item" href="#">Another action</a></li>
+                                <li><hr class="dropdown-divider"></li>
+                                <li><a class="dropdown-item" href="#">Something else here</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item dropdown ms-5 ">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                SHOP
+                            </a>
+                            <ul class="dropdown-menu">                                
+                                <li><a class="dropdown-item" href="#">Action</a></li>
+                                <li><a class="dropdown-item" href="#">Another action</a></li>
+                                <li><hr class="dropdown-divider"></li>
+                                <li><a class="dropdown-item" href="#">Something else here</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item dropdown ms-5">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                PAGES
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="#">Action</a></li>
+                                <li><a class="dropdown-item" href="#">Another action</a></li>
+                                <li><hr class="dropdown-divider"></li>
+                                <li><a class="dropdown-item" href="#">Something else here</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item ms-5">
+                            <a class="nav-link " aria-current="page" href="#">BLOG</a>
+                        </li>
+                        <li class="nav-item ms-5">
+                            <a class="nav-link " aria-current="page" href="#">CONTACT US</a>
+                        </li>
+                    </ul>
+                    <ul class="navbar-nav ms-auto me-2">
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">WISHLIST</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">CART</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+        <div id="carouselExampleIndicators" class="carousel slide" >
+            <div class="carousel-indicators" >
+                <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+            </div>
+            <div class="carousel-inner ">
+                <div class="carousel-item active">
+                    <img src="s.webp" class="d-block w-100" alt="...">
+                </div>
+                <div class="carousel-item">
+                    <img src="f.jpg" class="d-block w-100" alt="...">
+                </div>
+                <div class="carousel-item">
+                    <img src="..." class="d-block w-100" alt="...">
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+        <h1 class = "text-center text-secondary ">NEW COLLECTION</h1>
+        <div class="row " style="margin-left: 45px; padding-top: 100px;">
+            <div class="col-sm-4 mb-3 mb-sm-0 ">
+                <div class="card " style="width: 20rem; height: 30rem;">
+                    <img src="image1.jpg" class="card-img" alt="..." style="height: 100%; object-fit: cover;">
+                    
+                </div>
+            </div>
+            <div class="col-sm-4 mb-3 mb-sm-0">
+                <div class="card" style="width: 20rem; height: 30rem;">
+                    <img src="image2.jpg" class="card-img" alt="..." style="height: 100%; object-fit: cover;">
+                    
+                </div>
+            </div>
+            <div class="col-sm-4 mb-3 mb-sm-0">
+                <div class="card" style="width: 20rem; height: 30rem;">
+                    <img src="image3.jpg" class="card-img" alt="..." style="height: 100%; object-fit: cover;">
+                    
+                </div>
+            </div>
+        </div>
+        <footer class="bg-secondary text-white text-center p-3 mt-5">
+            2026 Copyright - All Right Reseived
+        </footer>        
+    </body>
+</html>
